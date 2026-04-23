@@ -6,6 +6,7 @@ def greet(name):
         f"Hey there, {name}!",
         f"Good to see you, {name}!",
         f"Welcome back, {name}!",
+        f"Howdy, {name}!",
     ]
     return random.choice(greetings)
 
